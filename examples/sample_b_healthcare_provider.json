@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC DEMONSTRATION DATA. This fictional healthcare provider and all records below are invented for training. No live public-records lookup was performed.",
+  "provider": {
+    "name": "Fictional Meadowlark Home Health LLC",
+    "npi": "SYNTHETIC-NPI-001",
+    "identifier_note": "Training placeholder, not a valid National Provider Identifier. Do not query live registries with it.",
+    "specialty": "Home health agency"
+  },
+  "registration_date": "2025-01-06",
+  "sources_checked": [
+    {
+      "source_name": "Synthetic NPPES",
+      "url": "https://example.org/synthetic/sample-b/nppes",
+      "date_accessed": "2026-01-15",
+      "records": 1,
+      "status": "Simulated active registration"
+    },
+    {
+      "source_name": "Synthetic HHS-OIG LEIE",
+      "url": "https://example.org/synthetic/sample-b/leie",
+      "date_accessed": "2026-01-15",
+      "records": 1,
+      "status": "Simulated exclusion"
+    },
+    {
+      "source_name": "Synthetic SAM.gov Exclusions",
+      "url": "https://example.org/synthetic/sample-b/sam",
+      "date_accessed": "2026-01-15",
+      "records": 0,
+      "status": "Simulated no match"
+    },
+    {
+      "source_name": "Synthetic CMS Public Utilization",
+      "url": "https://example.org/synthetic/sample-b/cms",
+      "date_accessed": "2026-01-15",
+      "records": 2,
+      "status": "Simulated utilization summary"
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "Fictional Meadowlark Home Health LLC",
+      "source": "Synthetic HHS-OIG LEIE",
+      "exclusion_date": "2025-09-01",
+      "active": true,
+      "url": "https://example.org/synthetic/sample-b/leie"
+    }
+  ],
+  "awards": [],
+  "affiliates": [],
+  "utilization": [
+    {
+      "year": 2024,
+      "services": 420,
+      "beneficiaries": 110,
+      "paid": 84000,
+      "peer_median_paid": 91000
+    },
+    {
+      "year": 2025,
+      "services": 1860,
+      "beneficiaries": 145,
+      "paid": 372000,
+      "peer_median_paid": 96000
+    }
+  ],
+  "review_questions": [
+    "Which billing records, if any, are dated after the simulated exclusion?",
+    "Does the increase in services per beneficiary have a documented operational explanation?"
+  ]
+}

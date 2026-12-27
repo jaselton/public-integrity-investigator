@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC DEMONSTRATION DATA. This fictional nonprofit and all grants, financial figures, and people below are invented for training. No live public-records lookup was performed.",
+  "organization": {
+    "name": "Fictional Lantern Community Services",
+    "ein": "SYNTHETIC-EIN-001",
+    "identifier_note": "Training placeholder, not a valid employer identification number. Do not query live registries with it."
+  },
+  "registration_date": "2018-03-12",
+  "sources_checked": [
+    {
+      "source_name": "Synthetic USAspending.gov",
+      "url": "https://example.org/synthetic/sample-c/grants",
+      "date_accessed": "2026-01-15",
+      "records": 3,
+      "status": "Simulated grant records"
+    },
+    {
+      "source_name": "Synthetic IRS Form 990 via ProPublica Nonprofit Explorer",
+      "url": "https://example.org/synthetic/sample-c/form-990",
+      "date_accessed": "2026-01-15",
+      "records": 1,
+      "status": "Simulated annual filing"
+    }
+  ],
+  "exclusions": [],
+  "awards": [
+    {
+      "award_id": "SYN-GRANT-001",
+      "amount": 720000,
+      "date": "2025-02-03",
+      "url": "https://example.org/synthetic/sample-c/grant-001"
+    },
+    {
+      "award_id": "SYN-GRANT-002",
+      "amount": 120000,
+      "date": "2025-05-12",
+      "url": "https://example.org/synthetic/sample-c/grant-002"
+    },
+    {
+      "award_id": "SYN-GRANT-003",
+      "amount": 60000,
+      "date": "2025-08-18",
+      "url": "https://example.org/synthetic/sample-c/grant-003"
+    }
+  ],
+  "affiliates": [],
+  "form_990": {
+    "fiscal_year": 2025,
+    "total_revenue": 1000000,
+    "government_grants": 900000,
+    "largest_grant": 720000,
+    "total_expenses": 960000,
+    "program_service_expenses": 672000,
+    "executive_compensation": 240000,
+    "peer_median_executive_compensation": 120000,
+    "related_party_transactions": [
+      {
+        "counterparty": "Fictional Lantern Facilities LLC",
+        "relationship": "Company owned by a fictional board member",
+        "amount": 145000,
+        "description": "Facilities services",
+        "board_approval_documented": false
+      }
+    ]
+  },
+  "review_questions": [
+    "How dependent is the organization on its largest grant?",
+    "How does executive compensation compare with peer organizations?",
+    "What conflict-of-interest disclosures and board approvals exist for the related-party transaction?"
+  ]
+}

@@ -1,0 +1,131 @@
+record_id,vendor_name,amount,payment_date,category,source_url,data_label
+PO-1001,Regional Vendor 01 Inc,8755.49,2024-02-09,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1001,SYNTHETIC - fictional demonstration data
+PO-1002,Regional Vendor 01 Inc,4340.32,2024-05-31,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1002,SYNTHETIC - fictional demonstration data
+PO-1003,Regional Vendor 01 Inc,7941.42,2024-08-21,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1003,SYNTHETIC - fictional demonstration data
+PO-1004,Regional Vendor 01 Inc,8295.25,2024-01-04,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1004,SYNTHETIC - fictional demonstration data
+PO-1005,Regional Vendor 02 Inc,2377.74,2024-08-21,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1005,SYNTHETIC - fictional demonstration data
+PO-1006,Regional Vendor 02 Inc,3530.15,2024-12-04,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1006,SYNTHETIC - fictional demonstration data
+PO-1007,Regional Vendor 02 Inc,9135.47,2024-04-15,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1007,SYNTHETIC - fictional demonstration data
+PO-1008,Regional Vendor 02 Inc,9971.69,2024-06-27,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1008,SYNTHETIC - fictional demonstration data
+PO-1009,Regional Vendor 03 Inc,6106.71,2024-12-16,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1009,SYNTHETIC - fictional demonstration data
+PO-1010,Regional Vendor 03 Inc,654.62,2024-03-18,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1010,SYNTHETIC - fictional demonstration data
+PO-1011,Regional Vendor 03 Inc,12146.42,2024-04-24,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1011,SYNTHETIC - fictional demonstration data
+PO-1012,Regional Vendor 03 Inc,5729.68,2024-12-16,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1012,SYNTHETIC - fictional demonstration data
+PO-1013,Regional Vendor 04 Inc,1979.10,2024-08-08,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1013,SYNTHETIC - fictional demonstration data
+PO-1014,Regional Vendor 04 Inc,1531.04,2024-05-30,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1014,SYNTHETIC - fictional demonstration data
+PO-1015,Regional Vendor 04 Inc,2989.41,2024-09-27,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1015,SYNTHETIC - fictional demonstration data
+PO-1016,Regional Vendor 04 Inc,696.73,2024-08-27,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1016,SYNTHETIC - fictional demonstration data
+PO-1017,Regional Vendor 05 Inc,2389.17,2024-07-17,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1017,SYNTHETIC - fictional demonstration data
+PO-1018,Regional Vendor 05 Inc,2509.48,2024-06-24,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1018,SYNTHETIC - fictional demonstration data
+PO-1019,Regional Vendor 05 Inc,2444.21,2024-04-18,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1019,SYNTHETIC - fictional demonstration data
+PO-1020,Regional Vendor 05 Inc,4218.30,2024-02-08,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1020,SYNTHETIC - fictional demonstration data
+PO-1021,Regional Vendor 06 Inc,840.11,2024-09-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1021,SYNTHETIC - fictional demonstration data
+PO-1022,Regional Vendor 06 Inc,760.40,2024-05-20,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1022,SYNTHETIC - fictional demonstration data
+PO-1023,Regional Vendor 06 Inc,2269.42,2024-11-18,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1023,SYNTHETIC - fictional demonstration data
+PO-1024,Regional Vendor 06 Inc,11392.13,2024-12-20,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1024,SYNTHETIC - fictional demonstration data
+PO-1025,Regional Vendor 07 Inc,2399.75,2024-12-17,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1025,SYNTHETIC - fictional demonstration data
+PO-1026,Regional Vendor 07 Inc,782.60,2024-03-25,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1026,SYNTHETIC - fictional demonstration data
+PO-1027,Regional Vendor 07 Inc,773.63,2024-11-20,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1027,SYNTHETIC - fictional demonstration data
+PO-1028,Regional Vendor 07 Inc,11743.61,2024-05-27,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1028,SYNTHETIC - fictional demonstration data
+PO-1029,Regional Vendor 08 Inc,1000.01,2024-11-28,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1029,SYNTHETIC - fictional demonstration data
+PO-1030,Regional Vendor 08 Inc,1612.50,2024-07-03,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1030,SYNTHETIC - fictional demonstration data
+PO-1031,Regional Vendor 08 Inc,1241.39,2024-02-01,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1031,SYNTHETIC - fictional demonstration data
+PO-1032,Regional Vendor 08 Inc,5171.44,2024-12-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1032,SYNTHETIC - fictional demonstration data
+PO-1033,Regional Vendor 09 Inc,692.67,2024-05-07,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1033,SYNTHETIC - fictional demonstration data
+PO-1034,Regional Vendor 09 Inc,919.85,2024-11-07,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1034,SYNTHETIC - fictional demonstration data
+PO-1035,Regional Vendor 09 Inc,1209.94,2024-08-19,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1035,SYNTHETIC - fictional demonstration data
+PO-1036,Regional Vendor 09 Inc,724.43,2024-04-24,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1036,SYNTHETIC - fictional demonstration data
+PO-1037,Regional Vendor 10 Inc,1045.82,2024-02-16,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1037,SYNTHETIC - fictional demonstration data
+PO-1038,Regional Vendor 10 Inc,5703.58,2024-02-06,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1038,SYNTHETIC - fictional demonstration data
+PO-1039,Regional Vendor 10 Inc,2207.52,2024-03-15,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1039,SYNTHETIC - fictional demonstration data
+PO-1040,Regional Vendor 10 Inc,3130.57,2024-09-05,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1040,SYNTHETIC - fictional demonstration data
+PO-1041,Regional Vendor 11 Inc,1667.22,2024-10-14,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1041,SYNTHETIC - fictional demonstration data
+PO-1042,Regional Vendor 11 Inc,6494.66,2024-08-15,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1042,SYNTHETIC - fictional demonstration data
+PO-1043,Regional Vendor 11 Inc,964.24,2024-09-05,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1043,SYNTHETIC - fictional demonstration data
+PO-1044,Regional Vendor 11 Inc,1129.03,2024-10-17,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1044,SYNTHETIC - fictional demonstration data
+PO-1045,Regional Vendor 12 Inc,1567.69,2024-02-06,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1045,SYNTHETIC - fictional demonstration data
+PO-1046,Regional Vendor 12 Inc,1862.94,2024-07-08,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1046,SYNTHETIC - fictional demonstration data
+PO-1047,Regional Vendor 12 Inc,5509.37,2024-03-22,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1047,SYNTHETIC - fictional demonstration data
+PO-1048,Regional Vendor 12 Inc,2761.22,2024-11-11,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1048,SYNTHETIC - fictional demonstration data
+PO-1049,Regional Vendor 13 Inc,1946.37,2024-03-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1049,SYNTHETIC - fictional demonstration data
+PO-1050,Regional Vendor 13 Inc,1040.54,2024-03-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1050,SYNTHETIC - fictional demonstration data
+PO-1051,Regional Vendor 13 Inc,1938.95,2024-03-06,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1051,SYNTHETIC - fictional demonstration data
+PO-1052,Regional Vendor 13 Inc,1347.25,2024-02-21,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1052,SYNTHETIC - fictional demonstration data
+PO-1053,Regional Vendor 14 Inc,6920.00,2024-08-23,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1053,SYNTHETIC - fictional demonstration data
+PO-1054,Regional Vendor 14 Inc,4707.39,2024-02-02,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1054,SYNTHETIC - fictional demonstration data
+PO-1055,Regional Vendor 14 Inc,1916.38,2024-11-27,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1055,SYNTHETIC - fictional demonstration data
+PO-1056,Regional Vendor 14 Inc,1211.88,2024-03-07,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1056,SYNTHETIC - fictional demonstration data
+PO-1057,Regional Vendor 01 Inc,652.74,2025-01-29,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1057,SYNTHETIC - fictional demonstration data
+PO-1058,Regional Vendor 01 Inc,718.53,2025-02-24,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1058,SYNTHETIC - fictional demonstration data
+PO-1059,Regional Vendor 01 Inc,1162.59,2025-11-21,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1059,SYNTHETIC - fictional demonstration data
+PO-1060,Regional Vendor 01 Inc,707.87,2025-07-15,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1060,SYNTHETIC - fictional demonstration data
+PO-1061,Regional Vendor 02 Inc,7260.98,2025-01-10,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1061,SYNTHETIC - fictional demonstration data
+PO-1062,Regional Vendor 02 Inc,1843.98,2025-02-03,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1062,SYNTHETIC - fictional demonstration data
+PO-1063,Regional Vendor 02 Inc,1852.67,2025-02-26,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1063,SYNTHETIC - fictional demonstration data
+PO-1064,Regional Vendor 02 Inc,1456.35,2025-04-28,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1064,SYNTHETIC - fictional demonstration data
+PO-1065,Regional Vendor 03 Inc,986.87,2025-11-13,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1065,SYNTHETIC - fictional demonstration data
+PO-1066,Regional Vendor 03 Inc,2213.13,2025-01-29,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1066,SYNTHETIC - fictional demonstration data
+PO-1067,Regional Vendor 03 Inc,641.74,2025-03-10,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1067,SYNTHETIC - fictional demonstration data
+PO-1068,Regional Vendor 03 Inc,3093.53,2025-02-20,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1068,SYNTHETIC - fictional demonstration data
+PO-1069,Regional Vendor 04 Inc,10252.45,2025-05-15,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1069,SYNTHETIC - fictional demonstration data
+PO-1070,Regional Vendor 04 Inc,10303.23,2025-06-25,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1070,SYNTHETIC - fictional demonstration data
+PO-1071,Regional Vendor 04 Inc,7807.85,2025-01-20,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1071,SYNTHETIC - fictional demonstration data
+PO-1072,Regional Vendor 04 Inc,1941.94,2025-06-13,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1072,SYNTHETIC - fictional demonstration data
+PO-1073,Regional Vendor 05 Inc,6156.15,2025-06-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1073,SYNTHETIC - fictional demonstration data
+PO-1074,Regional Vendor 05 Inc,834.53,2025-11-05,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1074,SYNTHETIC - fictional demonstration data
+PO-1075,Regional Vendor 05 Inc,3450.11,2025-05-08,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1075,SYNTHETIC - fictional demonstration data
+PO-1076,Regional Vendor 05 Inc,6506.64,2025-11-14,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1076,SYNTHETIC - fictional demonstration data
+PO-1077,Regional Vendor 06 Inc,824.65,2025-07-28,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1077,SYNTHETIC - fictional demonstration data
+PO-1078,Regional Vendor 06 Inc,1557.51,2025-06-25,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1078,SYNTHETIC - fictional demonstration data
+PO-1079,Regional Vendor 06 Inc,11740.46,2025-02-13,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1079,SYNTHETIC - fictional demonstration data
+PO-1080,Regional Vendor 06 Inc,817.18,2025-09-23,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1080,SYNTHETIC - fictional demonstration data
+PO-1081,Regional Vendor 07 Inc,11461.80,2025-09-03,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1081,SYNTHETIC - fictional demonstration data
+PO-1082,Regional Vendor 07 Inc,1796.01,2025-05-09,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1082,SYNTHETIC - fictional demonstration data
+PO-1083,Regional Vendor 07 Inc,4190.76,2025-01-16,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1083,SYNTHETIC - fictional demonstration data
+PO-1084,Regional Vendor 07 Inc,2053.01,2025-11-10,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1084,SYNTHETIC - fictional demonstration data
+PO-1085,Regional Vendor 08 Inc,3493.94,2025-10-09,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1085,SYNTHETIC - fictional demonstration data
+PO-1086,Regional Vendor 08 Inc,1041.63,2025-08-06,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1086,SYNTHETIC - fictional demonstration data
+PO-1087,Regional Vendor 08 Inc,12056.52,2025-01-07,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1087,SYNTHETIC - fictional demonstration data
+PO-1088,Regional Vendor 08 Inc,4062.04,2025-06-13,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1088,SYNTHETIC - fictional demonstration data
+PO-1089,Regional Vendor 09 Inc,4003.53,2025-09-19,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1089,SYNTHETIC - fictional demonstration data
+PO-1090,Regional Vendor 09 Inc,1504.52,2025-06-05,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1090,SYNTHETIC - fictional demonstration data
+PO-1091,Regional Vendor 09 Inc,877.07,2025-09-25,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1091,SYNTHETIC - fictional demonstration data
+PO-1092,Regional Vendor 09 Inc,1273.55,2025-03-04,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1092,SYNTHETIC - fictional demonstration data
+PO-1093,Regional Vendor 10 Inc,2337.31,2025-03-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1093,SYNTHETIC - fictional demonstration data
+PO-1094,Regional Vendor 10 Inc,10616.55,2025-08-29,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1094,SYNTHETIC - fictional demonstration data
+PO-1095,Regional Vendor 10 Inc,860.45,2025-09-04,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1095,SYNTHETIC - fictional demonstration data
+PO-1096,Regional Vendor 10 Inc,8039.98,2025-01-21,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1096,SYNTHETIC - fictional demonstration data
+PO-1097,Regional Vendor 11 Inc,7901.45,2025-12-01,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1097,SYNTHETIC - fictional demonstration data
+PO-1098,Regional Vendor 11 Inc,1419.91,2025-01-24,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1098,SYNTHETIC - fictional demonstration data
+PO-1099,Regional Vendor 11 Inc,2606.33,2025-06-19,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1099,SYNTHETIC - fictional demonstration data
+PO-1100,Regional Vendor 11 Inc,3017.97,2025-07-04,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1100,SYNTHETIC - fictional demonstration data
+PO-1101,Regional Vendor 12 Inc,8048.49,2025-06-03,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1101,SYNTHETIC - fictional demonstration data
+PO-1102,Regional Vendor 12 Inc,4036.17,2025-04-22,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1102,SYNTHETIC - fictional demonstration data
+PO-1103,Regional Vendor 12 Inc,1445.29,2025-12-11,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1103,SYNTHETIC - fictional demonstration data
+PO-1104,Regional Vendor 12 Inc,11361.18,2025-10-22,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1104,SYNTHETIC - fictional demonstration data
+PO-1105,Regional Vendor 13 Inc,1045.42,2025-09-18,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1105,SYNTHETIC - fictional demonstration data
+PO-1106,Regional Vendor 13 Inc,10079.18,2025-02-26,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1106,SYNTHETIC - fictional demonstration data
+PO-1107,Regional Vendor 13 Inc,2522.43,2025-09-09,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1107,SYNTHETIC - fictional demonstration data
+PO-1108,Regional Vendor 13 Inc,1503.26,2025-09-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1108,SYNTHETIC - fictional demonstration data
+PO-1109,Regional Vendor 14 Inc,2720.62,2025-01-30,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1109,SYNTHETIC - fictional demonstration data
+PO-1110,Regional Vendor 14 Inc,941.91,2025-10-06,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1110,SYNTHETIC - fictional demonstration data
+PO-1111,Regional Vendor 14 Inc,1034.23,2025-05-30,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1111,SYNTHETIC - fictional demonstration data
+PO-1112,Regional Vendor 14 Inc,2051.97,2025-11-04,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1112,SYNTHETIC - fictional demonstration data
+PO-1113,Fictional Apex Civic Contractors LLC,14210.50,2024-03-12,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1113,SYNTHETIC - fictional demonstration data
+PO-1114,Fictional Apex Civic Contractors LLC,13890.25,2024-07-18,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1114,SYNTHETIC - fictional demonstration data
+PO-1115,Fictional Apex Civic Contractors LLC,13900.00,2024-10-22,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1115,SYNTHETIC - fictional demonstration data
+PO-1116,Fictional Apex Civic Contractors LLC,24850.00,2025-02-04,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1116,SYNTHETIC - fictional demonstration data
+PO-1117,Fictional Apex Civic Contractors LLC,24920.00,2025-02-11,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1117,SYNTHETIC - fictional demonstration data
+PO-1118,Fictional Apex Civic Contractors LLC,24750.00,2025-03-03,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1118,SYNTHETIC - fictional demonstration data
+PO-1119,Fictional Apex Civic Contractors LLC,24990.00,2025-03-17,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1119,SYNTHETIC - fictional demonstration data
+PO-1120,Fictional Apex Civic Contractors LLC,24600.00,2025-04-08,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1120,SYNTHETIC - fictional demonstration data
+PO-1121,Fictional Apex Civic Contractors LLC,24880.00,2025-04-21,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1121,SYNTHETIC - fictional demonstration data
+PO-1122,Fictional Apex Civic Contractors LLC,38400.00,2025-06-09,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1122,SYNTHETIC - fictional demonstration data
+PO-1123,Fictional Apex Civic Contractors LLC,41200.00,2025-08-14,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1123,SYNTHETIC - fictional demonstration data
+PO-1124,Fictional Apex Civic Contractors LLC,44500.00,2025-10-02,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1124,SYNTHETIC - fictional demonstration data
+PO-1125,Fictional Apex Civic Contractors LLC,19450.00,2025-05-15,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1125,SYNTHETIC - fictional demonstration data
+PO-1126,Fictional Apex Civic Contractors LLC,19450.00,2025-05-15,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1126,SYNTHETIC - fictional demonstration data
+PO-1127,Regional Vendor 03 Inc,8725.40,2025-06-18,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1127,SYNTHETIC - fictional demonstration data
+PO-1128,Regional Vendor 03 Inc,8725.40,2025-06-18,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1128,SYNTHETIC - fictional demonstration data
+PO-1129,Regional Vendor 07 Inc,11340.80,2025-09-10,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1129,SYNTHETIC - fictional demonstration data
+PO-1130,Regional Vendor 07 Inc,11340.80,2025-09-10,Municipal Facilities,https://example.org/synthetic/municipal-procurement/PO-1130,SYNTHETIC - fictional demonstration data

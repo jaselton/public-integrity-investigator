@@ -1,0 +1,62 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC DEMONSTRATION DATA. All entities, people, exclusions, and awards in this file are fictional. No live public-records lookup was performed.",
+  "registration_date": "2024-01-10",
+  "sources_checked": [
+    {
+      "source_name": "Synthetic SAM.gov Exclusions",
+      "url": "https://example.org/synthetic/sample-a/synthetic-sam-gov-exclusions",
+      "date_accessed": "2026-12-26",
+      "records": 1,
+      "status": "Match Found"
+    },
+    {
+      "source_name": "Synthetic USAspending.gov",
+      "url": "https://example.org/synthetic/sample-a/synthetic-usaspending-gov",
+      "date_accessed": "2026-12-26",
+      "records": 3,
+      "status": "Checked"
+    },
+    {
+      "source_name": "Synthetic State Corporate Registry",
+      "url": "https://example.org/synthetic/sample-a/synthetic-state-corporate-registry",
+      "date_accessed": "2026-12-26",
+      "records": 3,
+      "status": "Cluster Found"
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "Fictional Apex Civic Contractors LLC",
+      "source": "Synthetic SAM.gov Exclusions",
+      "exclusion_date": "2025-01-15",
+      "active": true,
+      "url": "https://example.org/synthetic/sample-a/exclusion-001"
+    }
+  ],
+  "awards": [
+    {
+      "award_id": "AWD-2025-881",
+      "amount": 275000.0,
+      "date": "2025-04-21",
+      "url": "https://example.org/synthetic/sample-a/award-001"
+    }
+  ],
+  "affiliates": [
+    {
+      "name": "Fictional Apex Civic Contractors LLC",
+      "address": "400 FICTIONAL PLAZA STE 200",
+      "officer": "FICTIONAL OFFICER A"
+    },
+    {
+      "name": "Fictional Apex Infrastructure Partners LLC",
+      "address": "400 FICTIONAL PLAZA STE 200",
+      "officer": "FICTIONAL OFFICER A"
+    },
+    {
+      "name": "Fictional Summit Municipal Supply LLC",
+      "address": "400 FICTIONAL PLAZA STE 200",
+      "officer": "FICTIONAL OFFICER A"
+    }
+  ]
+}
