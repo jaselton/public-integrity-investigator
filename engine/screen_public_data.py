@@ -26,7 +26,11 @@ def main() -> int:
     parser.add_argument("--entity-json", dest="entity_json", default=None, help="Path to structured public-records entity lookup JSON.")
     parser.add_argument("--outdir", required=True, help="Output directory for deliverables.")
     parser.add_argument("--subject", required=True, help="Investigation subject name.")
+    parser.add_argument("--review-organizations", action="store_true",
+                        help="Write a separate offline name review for a public CSV (optional dependencies)")
     args = parser.parse_args()
+    if args.review_organizations and not (args.input_path or "").lower().endswith(".csv"):
+        parser.error("--review-organizations requires a CSV input")
 
     if not args.input_path and not args.entity_json:
         parser.error("Provide at least one of --input or --entity-json.")
@@ -55,6 +59,18 @@ def main() -> int:
     md_path = os.path.join(args.outdir, f"{slug}_lead_memo.md")
     docx_path = os.path.join(args.outdir, f"{slug}_lead_memo.docx")
     json_path = os.path.join(args.outdir, f"{slug}_summary.json")
+
+    if args.review_organizations:
+        import csv
+        review_path = Path(args.outdir) / f"{slug}_organization_review.json"
+        try:
+            from review_organizations import write_review
+            write_review(Path(args.input_path), review_path, col_mapping["entity"], col_mapping["record_id"])
+        except ImportError:
+            parser.error("Install requirements-review.txt for organization review")
+        except (ValueError, OSError, csv.Error) as exc:
+            parser.error(str(exc))
+        print(f"[OK] Separate organization review: {review_path}")
 
     build_evidence_workbook(result, xlsx_path)
     build_markdown_memo(result, md_path)

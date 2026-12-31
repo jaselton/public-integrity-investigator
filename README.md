@@ -78,6 +78,26 @@ The suite runs three synthetic cases: anomalous procurement, a clean baseline, a
 
 Every generated records request is a draft for review. The requester must choose the applicable federal, state, or local law, narrow the scope, and set a fee limit. The user approves the exact text, recipient, and fees before anything is sent.
 
+## Optional offline organization review
+
+Use a second environment if you want name comparison. The standard installation and scoring rules stay unchanged. Tested with Python 3.12. PyICU may require a C++ compiler, ICU development headers and pkg-config.
+
+```bash
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt -r requirements-review.txt
+python engine/screen_public_data.py --review-organizations \
+  --input examples/sample_a_municipal_procurement.csv \
+  --subject "Example" --outdir outputs/review-1
+python -m unittest discover -s tests
+```
+
+Use a new output directory for each run. Supply a public UTF-8 CSV with unique nonblank record IDs and organization names. This mode uses the screening engine's recognized columns. For custom headers run `python engine/review_organizations.py --input FILE.csv --id-column ID --name-column COMPANY --out ../review.json` instead.
+
+The separate organization review JSON links source rows to distinct [FollowTheMoney](https://github.com/opensanctions/followthemoney) labels. It records the input SHA-256 and leaves every payment intact. [Nomenklatura](https://github.com/opensanctions/nomenklatura) LogicV2 compares pairs of distinct names, with a limit of 200 labels per file. Splitting a file misses cross-file pairs. The 0.70 threshold is uncalibrated. A suggested pair only warrants checking independent identifiers. Similarity cannot establish identity or misconduct. This report never changes the workbook, findings or tier.
+
+Only use public organizational spending records. Keep original inputs and plaintext reports private. No account, external data or network lookup is needed during review.
+
 ## License
 
 [MIT License](LICENSE)
