@@ -1,0 +1,2 @@
+followthemoney==4.13.0
+nomenklatura==4.18.2
