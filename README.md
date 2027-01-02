@@ -1,5 +1,11 @@
 # Public-Records Fraud & Program Integrity Investigator
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="launch-still.webp">
+  <img src="launch.webp" width="100%" alt="Public Integrity Investigator. Follow the formulas.">
+</picture>
+
+
 A public-records screening toolkit that turns spending or billing data into an eight-tab Excel evidence workbook with live formulas, a source-cited findings memo in Markdown and Word, a JSON summary, and a draft records request for review.
 
 The companion **Public-Records Fraud Investigator** Grok Bot template uses this repository. It fetches the engine automatically when needed and uses the skills in `bot_package/`.
